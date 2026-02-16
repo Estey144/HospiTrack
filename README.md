@@ -29,7 +29,7 @@ HospiTrack is a comprehensive digital solution designed to streamline healthcare
 - **Node.js 16+**
 - **Oracle Database** (or Oracle XE for development)
 - **Maven 3.6+**
-- **npm/yarn**
+- **npm**
 
 ### Installation & Setup
 
