@@ -15,7 +15,7 @@ HospiTrack is a comprehensive digital solution designed to streamline healthcare
 | **Developer**       | **GitHub Profile**                      | **Role**       |
 | ------------------------- | --------------------------------------------- | -------------------- |
 | **Adib Bin Iqbal**  | [@adibbiniqbal](https://github.com/adibbiniqbal) | Full-Stack Developer |
-| **Project Partner** | [@Estey144](https://github.com/Estey144)         | Full-Stack Developer |
+| **Shah Kaisarul Estey** | [@Estey144](https://github.com/Estey144)         | Full-Stack Developer |
 
 **Course**: CSE 216 - Database Sessional
 **Institution**: Bangladesh University of Engineering and Technology (BUET)
